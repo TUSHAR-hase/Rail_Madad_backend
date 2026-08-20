@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit real secrets)
+.env
+.env.local
+.env.production
+
+# Logs & temp files
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Flutter / Dart build artifacts
+Android_app/.dart_tool/
+Android_app/build/
+Android_app/.flutter-plugins*
+Android_app/.packages
